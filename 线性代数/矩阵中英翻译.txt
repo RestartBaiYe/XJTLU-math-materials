@@ -1,0 +1,268 @@
+Vocabulary Booklet for Linear Algebra
+Department of Foundational Mathematics School of Mathematics and Physics
+Chapter 1 Linear Equations in Linear Algebra
+Systems of Linear Equations
+augmented matrix	增广矩阵
+coefficient matrix	系数矩阵
+consistent	有解的/相容的
+elementary row operation	初等行变换
+existence	存在性
+floating point arithmetic	浮点运算
+inconsistent	无解的/不相容的
+interchange	交换
+invertible	可逆的
+linear equation	线性方程
+matrix	矩阵
+replacement	替换
+row equivalent	行等价的
+scaling	倍乘
+solution set	解集
+ system of linear equations / linear system
+线性方程组
+uniqueness	唯一性
+Row Reduction and Echelon Forms
+backward phase	向后步骤
+basic substitution	回代
+basic variable	基本变量
+ (row) echelon form	阶梯型（缩写为 REF）
+forward phase	向前步骤
+free variable	自由变量
+leading entry	先导元素
+pivot	主元
+pivot column	主元列
+pivot position	主元位置
+reduced (row) echelon form	简化阶梯型
+（缩写为RREF）
+row reduction	行简化
+Vector Equations
+a subset spanned by ...	由…张成的子集
+algebraic property	代数性质
+column vector	列向量
+linear combination	线性组合
+scalar	标量
+span / generate	生成
+vector equation	向量方程
+weight	权重
+The Matrix Equation 𝑨𝐱 = 𝐛
+identity matrix	单位矩阵
+matrix-vector product	矩阵向量乘积
+Solution Sets of Linear Systems
+homogeneous system	齐次线性方程组
+indexed set	指标集
+nonhomogeneous system	非齐次线性方程组
+nontrivial solution	非平凡解
+parametric vector form	参数向量形式
+trivial solution	零解/平凡解
+Linearly Independent
+characterization of linearly dependent sets
+线性相关集的特征
+linearly dependence relation	线性相关关系
+linearly dependent	线性相关
+linearly independent	线性无关
+Introduction to Linear Transformations
+codomain	陪域
+domain	定义域
+image	像
+linear transformation	线性变换
+matrix transformation	矩阵变换
+projection	投影
+range	值域
+superposition principle	叠加原理
+transformation / function / mapping	变换/函数/映射
+The Matrix of a Linear Transformation
+contraction	收缩
+expansion	拉伸
+one-to-one / injective	一对一的/单射
+onto / surjective	到…上的/满射
+reflection	反射
+rotation	旋转
+shear	剪切
+standard matrix for the linear transformation 𝑇
+线性变换𝑇的标准矩阵
+Matrix Algebra	
+Matrix Operations
+composition	复合
+diagonal entries	对角元素
+diagonal matrix	对角矩阵
+lower triangular matrix	下三角矩阵
+matrix multiplication	矩阵乘法
+power of a matrix	矩阵的幂
+row-column rule	行列法则
+scalar multiple	数乘
+sum	和
+transpose	转置
+upper triangular matrix	上三角矩阵
+zero matrix	零矩阵
+The Inverse of a Matrix
+algorithm	算法
+determinant	行列式
+elementary matrix	初等矩阵
+inverse	逆
+invertible matrix / nonsingular matrix	可逆矩阵/非奇异矩阵
+noninvertible matrix / singular matrix	不可逆矩阵/奇异矩阵
+Characterizations of Invertible Matrices
+square matrix	方阵
+the Invertible Matrix Theorem	可逆矩阵定理
+Partitioned Matrices
+addition	加法
+block diagonal matrix	分块对角矩阵 block upper triangular matrix	分块上三角矩阵 column-row expansion	列-行展开
+partitioned matrix	分块矩阵
+scalar multiplication	数乘
+Determinants
+Introduction to Determinants
+cofactor	代数余子式
+cofactor expansion	代数余子式展开式
+cofactor expansion across the first row
+第一行的代数余子式展开式
+entry	元素
+main diagonal	主对角线
+recursive definition	递归定义
+submatrix	子矩阵
+triangular matrix	三角阵
+vertical line	竖线
+Properties of Determinants
+column operation	列变换
+common multiple of one row	某一行的公因子
+factor out	提出
+linearity property of the determinant function
+行列式函数的线性性质
+Cramer’s Rule, Volume, and Linear Transformation
+adjugate / classical adjoint	伴随矩阵
+area	面积
+Cramer’s Rule	克拉默法则
+Laplace transform	拉普拉斯变换
+linear differential equation	线性微分方程
+parallelepiped	平行六面体
+parallelogram	平行四边形
+parameter	参数
+volume	体积
+Vector Spaces
+Vector Spaces and Subspaces
+associative property	结合律
+axiom	公理
+commutative property	交换律
+distributive property	分配律
+intersection of subspaces	交空间（子空间的交）
+matrix space	矩阵空间
+proper subspace	真子空间
+spanning set / generating set	生成集
+subspace	子空间
+sum of subspaces	和空间（子空间的和）
+trivial subspace	平凡子空间
+union of subspaces	子空间的并
+vector spaces / linear space	向量空间/线性空间
+zero subspace	零子空间
+Null Spaces, Column Spaces, and Linear Transformations
+column space	列空间
+kernel	核
+null space	零空间
+Linearly Independent Sets; Bases
+bases	基（复数）
+basis	基（单数）
+𝑛-tuple	𝑛元有序组
+nonpivot column	非主元列
+the Spanning Set Theorem	生成集定理
+standard basis	标准基
+Coordinate Systems
+coordinate	坐标
+coordinate system	坐标系
+isomorphic	同构的
+isomorphism	同构
+polynomial	多项式
+the ℬ-coordinate of 𝐱	𝐱的ℬ-坐标
+the coordinate mapping	坐标映射
+the coordinates of x relative to the basis ℬ
+𝐱相对于基ℬ的坐标
+the Unique Representation Theorem	唯一表示定理
+The Dimension of a Vector Space
+dimension	维数
+finite-dimensional	有限维的
+infinite-dimensional	无限维的
+the Basis Theorem	基定理
+Rank
+nullity	零维/零化度
+perpendicular	垂直
+rank	秩
+row space	行空间
+the Rank Theorem	秩定理
+Change of Basis
+the change-of-coordinates matrix from ℬ to 𝒞
+由ℬ到𝒞的
+坐标变换矩阵
+Eigenvalues and Eigenvectors
+Eigenvectors and Eigenvalues
+eigenspace	特征空间
+eigenvalue	特征值
+eigenvector	特征向量
+The Characteristic Equations
+characteristic equation	特征方程
+characteristic polynomial	特征多项式
+similar	相似的
+similarity	相似性
+Diagonalization
+(algebraic) multiplicity	（代数）重数
+diagonalizable	可对角化的
+diagonalization	对角化
+dynamical system	动力系统
+eigenvector basis	特征向量基
+factorization	因式分解
+Eigenvectors and Linear Transformations
+the ℬ-matrix for 𝑇 /
+the matrix for 𝑇 relative to ℬ
+the matrix for 𝑇 relative to bases ℬ
+and 𝒞
+𝑇的ℬ-矩阵/
+𝑇相对于ℬ的矩阵
+𝑇相对于基ℬ和𝒞的矩阵
+Orthogonality and Least Squares
+Inner Product, Length, and Orthogonality
+distance	距离
+dot product	点积
+inner product	内积
+length / norm	长度/范数
+normalize	单位化
+orthogonal	正交的
+orthogonal complement	正交补
+orthogonality	正交性
+the Pythagorean Theorem	勾股定理
+unit vector	单位向量
+Orthogonal Sets
+orthogonal basis	正交基
+orthogonal matrix	正交矩阵
+orthogonal projection	正交投影
+orthogonal set	正交集
+orthonormal basis	单位正交基
+orthonormal set	单位正交集
+Orthogonal Projections
+the Best Approximation Theorem	最佳逼近定理
+the Orthogonal Decomposition Theorem
+正交分解定理
+the Gram-Schmidt Process
+QR factorization	QR 分解
+the Gram-Schmidt Process	格拉姆-施密特过程
+Least-Squares Problems
+least squares problem	最小二乘问题
+least-squares solution	最小二乘解
+normal equation	正规方程/法方程
+Symmetric Matrices and Quadratic Forms
+Diagonalization of Symmetric Matrices
+orthogonally diagonalizable	可正交对角化
+projection matrix	投影矩阵
+spectral decomposition	谱分解
+spectrum	谱
+symmetric matrix	对称矩阵
+the Spectral Theorem for Symmetric Matrices
+对称矩阵的谱定理
+Quadratic Forms
+change of variable	变量代换
+cross-product term	交叉乘积项
+ellipse	椭圆
+hyperbola	双曲线
+indefinite	不定的
+negative definite	负定的
+negative semidefinite	半负定的
+positive definite	正定的
+positive definite matrix	正定矩阵
+positive semidefinite	半正定的
+principal axis	主轴
+quadratic form	二次型
